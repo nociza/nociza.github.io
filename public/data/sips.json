@@ -1,6 +1,43 @@
 [
   {
     "activity": {
+      "expiresAt": "2026-12-15T19:02:33Z",
+      "refreshedAt": "2026-12-01T19:02:33Z",
+      "state": "current"
+    },
+    "body": "After resting, this washed Catigua from Laos is relatively dark in the cup. The dominant note is unmistakable: a strong hit of dark chocolate.\n\nThe bag was roasted June 26, 2026, with a recommendation to rest it for at least two weeks.",
+    "brew": {},
+    "excerpt": "This washed Catigua from Laos settled into a relatively dark cup with a strong dark-chocolate character.",
+    "id": "20261201-0bee67bbce3a",
+    "image": {
+      "alt": "A reflective bronze coffee bag with a white label reading Laos washed Catigua, roasted June 26, 2026, and rest two weeks minimum.",
+      "src": "/images/sips/2026-12-01-dark-chocolate-after-a-long-rest-67bbce3a.jpg"
+    },
+    "kind": "coffee",
+    "observedAt": "2026-12-01T19:05:47Z",
+    "publishedAt": "2026-12-02T03:37:55Z",
+    "rating": null,
+    "receivedAt": "2026-12-01T19:02:33Z",
+    "setupIds": [],
+    "slug": "2026-12-01-dark-chocolate-after-a-long-rest",
+    "subject": {
+      "name": "Laos Washed Catigua",
+      "origin": "Laos",
+      "process": "washed",
+      "variety": "Catigua"
+    },
+    "tags": [
+      "coffee",
+      "Laos",
+      "washed"
+    ],
+    "tastingNotes": [
+      "dark chocolate"
+    ],
+    "title": "Dark Chocolate After a Long Rest"
+  },
+  {
+    "activity": {
       "expiresAt": "2026-10-06T20:19:25Z",
       "refreshedAt": "2026-09-22T20:19:25Z",
       "state": "current"
