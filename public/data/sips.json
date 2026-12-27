@@ -1,6 +1,42 @@
 [
   {
     "activity": {
+      "expiresAt": "2027-01-10T20:14:42Z",
+      "refreshedAt": "2026-12-27T20:14:42Z",
+      "state": "current"
+    },
+    "body": "I’m adding this washed Catigua from Laos to the rotation. It was roasted on June 26, 2026, with a recommendation to rest it for at least two weeks before brewing.\n\nThe gold valve bag keeps the presentation simple, with the coffee’s origin, variety, process, and roast date doing all the talking. I’ll leave tasting impressions for the cup rather than guessing from the label.",
+    "brew": {},
+    "excerpt": "A washed Catigua from Laos, roasted in late June and packed with a two-week minimum rest recommendation.",
+    "id": "20261227-ec6465265437",
+    "image": {
+      "alt": "Sealed matte-gold coffee bag with a one-way valve and a white label reading Laos washed Catigua, roasted June 26, 2026, and rest two weeks minimum.",
+      "src": "/images/sips/2026-12-27-laos-washed-catigua-65265437.jpg"
+    },
+    "kind": "coffee",
+    "observedAt": "2026-12-27T20:13:49Z",
+    "publishedAt": "2026-12-27T20:15:02Z",
+    "rating": null,
+    "receivedAt": "2026-12-27T20:14:42Z",
+    "setupIds": [],
+    "slug": "2026-12-27-laos-washed-catigua",
+    "subject": {
+      "name": "Laos Washed Catigua",
+      "origin": "Laos",
+      "process": "washed",
+      "variety": "Catigua"
+    },
+    "tags": [
+      "coffee",
+      "Laos",
+      "washed",
+      "Catigua"
+    ],
+    "tastingNotes": [],
+    "title": "Laos Washed Catigua"
+  },
+  {
+    "activity": {
       "expiresAt": "2026-12-15T19:02:33Z",
       "refreshedAt": "2026-12-01T19:02:33Z",
       "state": "current"
