@@ -5,9 +5,9 @@
       "refreshedAt": "2026-12-27T20:14:42Z",
       "state": "current"
     },
-    "body": "I’m adding this washed Catigua from Laos to the rotation. It was roasted on June 26, 2026, with a recommendation to rest it for at least two weeks before brewing.\n\nThe gold valve bag keeps the presentation simple, with the coffee’s origin, variety, process, and roast date doing all the talking. I’ll leave tasting impressions for the cup rather than guessing from the label.",
+    "body": "This washed Catigua from Laos is a very bright cup, with a floral lift and clear cherry notes. It’s one of my favorites so far.\n\nIt was roasted on June 26, 2026, with a recommendation to rest it for at least two weeks before brewing.",
     "brew": {},
-    "excerpt": "A washed Catigua from Laos, roasted in late June and packed with a two-week minimum rest recommendation.",
+    "excerpt": "A very bright washed Catigua with floral lift and clear cherry notes—one of my favorites so far.",
     "id": "20261227-ec6465265437",
     "image": {
       "alt": "Sealed matte-gold coffee bag with a one-way valve and a white label reading Laos washed Catigua, roasted June 26, 2026, and rest two weeks minimum.",
@@ -32,7 +32,11 @@
       "washed",
       "Catigua"
     ],
-    "tastingNotes": [],
+    "tastingNotes": [
+      "bright",
+      "floral",
+      "cherry"
+    ],
     "title": "Laos Washed Catigua"
   },
   {
